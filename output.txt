@@ -1,0 +1,13 @@
+total 60
+-rwxrwxrwx 1 root root   298 Mar 15 18:46 Makefile
+-rwxrwxrwx 1 root root     6 Mar 19 22:37 file.txt
+-rwxrwxrwx 1 root root   251 Mar 17 20:48 main.c
+-rwxrwxrwx 1 root root  6488 Mar 19 22:35 main.o
+-rwxrwxrwx 1 root root     0 Mar 19 22:37 output.txt
+-rwxrwxrwx 1 root root   949 Mar 19 22:15 parse.c
+-rwxrwxrwx 1 root root   491 Mar 19 22:18 parse.h
+-rwxrwxrwx 1 root root  6288 Mar 19 22:35 parse.o
+-rwxrwxrwx 1 root root  3446 Mar 19 22:36 shell.c
+-rwxrwxrwx 1 root root    96 Mar 19 13:23 shell.h
+-rwxrwxrwx 1 root root 11624 Mar 19 22:36 shell.o
+-rwxrwxrwx 1 root root 23552 Mar 19 22:36 tsh
